@@ -282,5 +282,3 @@ If you use this code or the community data, please cite:
 
 > Chen, Zhihong, et al. "Edge-centric connectome patterns of clinical heterogeneity in major depressive disorder: associations with transcriptomic and neurotransmitter profiles." *BMC Medicine* (2026): 1-27.
 
-Publication details and a DOI will be added when available.
-
