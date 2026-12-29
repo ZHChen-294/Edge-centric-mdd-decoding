@@ -280,8 +280,7 @@ Only group-level community data and atlas mappings are distributed. Raw fMRI tim
 
 If you use this code or the community data, please cite:
 
-> Chen Z, et al. *Edge-centric connectome patterns of clinical heterogeneity in major depressive disorder: Associations with transcriptomic and neurotransmitter profiles.*
-> Chen, Zhihong, et al. "Edge-centric connectome patterns of clinical heterogeneity in major depressive disorder: associations with transcriptomic and neurotransmitter profiles." BMC Medicine (2026): 1-27.
+> Chen, Zhihong, et al. "Edge-centric connectome patterns of clinical heterogeneity in major depressive disorder: associations with transcriptomic and neurotransmitter profiles." *BMC Medicine* (2026): 1-27.
 
 Publication details and a DOI will be added when available.
 
